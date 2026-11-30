@@ -186,19 +186,19 @@
    <div class="yx-answer"><span class="yx-tag">YOURx's answer</span>
     <p>YOURx's tirzepatide is compounded and filled by a licensed US pharmacy. Compounded medicines aren't FDA-approved, and YOURx says so up front. YOURx Health is also LegitScript certified. LegitScript is an independent service that checks online pharmacies and telehealth companies.</p>
    </div>
-   <p class="yx-check"><strong>How to check:</strong> Search "yourxhealth.com" on <a href="https://www.legitscript.com/websites/?checker_keywords=yourxhealth.com" target="_blank" rel="noopener">LegitScript's public lookup</a>. Then call YOURx and ask which pharmacy fills your prescription. A real program will tell you.</p>
+   <p class="yx-check"><strong>How to check:</strong> Search "yourxhealth.com" on <a href="https://www.legitscript.com/websites/?checker_keywords=yourxhealth.com" target="_blank" rel="noopener">LegitScript's public lookup</a>. Then email YOURx at <a href="mailto:info@yourxhealth.com">info@yourxhealth.com</a> and ask which pharmacy fills your prescription. A real program will tell you.</p>
   </div>
 
   <!-- 3 -->
   <div class="yx-item">
    <span class="yx-num">3</span>
-   <h2 class="yx-h2">"Will I talk to a real prescriber? Who?"</h2>
-   <p><span class="yx-lbl">Why it matters:</span> Some programs approve you off a form, and you never hear from a clinician again. GLP-1 medicine needs a real medical conversation, both at the start and when side effects come up.</p>
-   <p><span class="yx-lbl">A good answer looks like:</span> a live consultation, the name of the provider network, and a way to reach someone after you start.</p>
+   <h2 class="yx-h2">"Will a real prescriber review my case? Who?"</h2>
+   <p><span class="yx-lbl">Why it matters:</span> Some programs approve you off a form, and you never hear from a clinician again. GLP-1 medicine needs a real clinician, both at the start and when side effects come up.</p>
+   <p><span class="yx-lbl">A good answer looks like:</span> a licensed physician who reviews your health history, the name of the provider network, and a way to reach someone after you start.</p>
    <div class="yx-answer"><span class="yx-tag">YOURx's answer</span>
-    <p>A phone consultation with a licensed physician from the Dr. Telx network is included. A licensed physician decides whether a prescription fits you, not the website. After you start, you can reach licensed medical providers 24/7 at no extra cost.</p>
+    <p>A consultation with a licensed physician from the Dr. Telx network is included. A licensed physician decides whether a prescription fits you, not the website. After you start, you can reach licensed medical providers 24/7 at no extra cost.</p>
    </div>
-   <p class="yx-check"><strong>How to check:</strong> Call YOURx at <a href="tel:+18335631061">(833) 563-1061</a> before you sign up and ask what the consult covers.</p>
+   <p class="yx-check"><strong>How to check:</strong> Email YOURx at <a href="mailto:info@yourxhealth.com">info@yourxhealth.com</a> before you sign up and ask what the consult covers.</p>
   </div>
 
   <!-- 4 -->
@@ -271,7 +271,7 @@
     <tbody>
      <tr><td>Price in month 3?</td><td>Starts at $125; price doesn't rise with dose</td></tr>
      <tr><td>Who makes it?</td><td>Licensed US pharmacy · LegitScript certified</td></tr>
-     <tr><td>Real prescriber?</td><td>Phone consult with a licensed physician, included</td></tr>
+     <tr><td>Real prescriber?</td><td>Licensed physician consult, included</td></tr>
      <tr><td>Side effects?</td><td>Listed before you pay</td></tr>
      <tr><td>Pill vs shot?</td><td>Weekly tirzepatide injection with B12; capsules also available</td></tr>
      <tr><td>Not eligible?</td><td>You can't check out, so you never pay</td></tr>
@@ -357,7 +357,7 @@
    <p class="yx-cta-title">See your price at every dose</p>
    <a class="yx-btn" href="${survey}" data-yx-survey target="_top" rel="noopener">Get Started</a>
    <p class="yx-micro">About 5 minutes. A licensed physician reviews every request.</p>
-   <div class="yx-trust"><span>✓ LegitScript certified</span><span>✓ Licensed physicians</span><span>✓ Ships to all 50 states</span><span>✓ <a href="tel:+18335631061">(833) 563-1061</a></span></div>
+   <div class="yx-trust"><span>✓ LegitScript certified</span><span>✓ Licensed physicians</span><span>✓ Ships to all 50 states</span><span>✓ <a href="mailto:info@yourxhealth.com">info@yourxhealth.com</a></span></div>
   </div>
 
   <div class="yx-logo yx-logo-foot"><a href="${survey}" data-yx-survey target="_top" rel="noopener" aria-label="YOURx Health: get started"><img src="https://assets.cdn.filesafe.space/gEvLxQGmqQxP0v78ubVN/media/6ae8ec18736386d0dcea1109.svg" alt="YOURx Health" width="195" height="26" loading="lazy"></a></div>

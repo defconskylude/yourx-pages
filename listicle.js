@@ -255,12 +255,12 @@
   <div class="yx-item">
    <span class="yx-num">7</span>
    <h2 class="yx-h2">"Are the reviews real?"</h2>
-   <p><span class="yx-lbl">Why it matters:</span> Star ratings with no source, "ranked best" badges from sites you've never heard of, and one-line reviews from people with only a first name are everywhere in this industry. Many are easy to make up.</p>
-   <p><span class="yx-lbl">A good answer looks like:</span> reviews on a platform you can open yourself, with dates, details, a downside or two, and a note that results vary.</p>
+   <p><span class="yx-lbl">Why it matters:</span> Anyone can put five gold stars on their own website. That "Ranked #1" badge? Usually from a site you've never heard of. And a glowing review signed "Sarah K." with no date and no photo takes about thirty seconds to write.</p>
+   <p><span class="yx-lbl">A good answer looks like:</span> reviews you can click through and read on someone else's site. They have real dates and real details. And a few people weren't thrilled, because no company makes everybody happy.</p>
    <div class="yx-answer"><span class="yx-tag">YOURx's answer</span>
-    <p>YOURx reports more than 3,000 Google reviews with a 4.7-star average. That's a platform you can open and read yourself, 2-star reviews included. Patient videos and reviews are also at the bottom of this page.</p>
+    <p>YOURx has more than 3,000 reviews on Google, averaging 4.7 stars. That's Google, not their own website, so you can go read every one of them, the unhappy ones too. If you'd rather hear it straight from patients, there are short videos further down this page.</p>
    </div>
-   <p class="yx-check"><strong>How to check:</strong> Open the review platform yourself rather than trusting a screenshot. Read the 2- and 3-star reviews first. They tell you how a company handles problems.</p>
+   <p class="yx-check"><strong>How to check:</strong> Don't trust a screenshot. Look the company up on Google yourself, and skip the 5-star reviews at first. Go straight to the 2s and 3s. That's where you find out what goes wrong, and whether anyone bothers to fix it.</p>
   </div>
 
   <!-- summary -->

@@ -8,7 +8,7 @@
  */
 (function () {
   var CONFIG = {
-    surveyUrl: "https://rx.yourxhealth.com/intake/wm-ib7z0p",
+    surveyUrl: "https://rx.yourxhealth.com/intake/wm-ib7z0p?lander=listicle",
     defaultHeadline: "questions",
     headlines: {
       questions: {

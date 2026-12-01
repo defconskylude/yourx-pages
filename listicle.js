@@ -165,7 +165,6 @@
    <p>If a program can't answer these 7 questions plainly, in writing, before you pay, that tells you something. That goes for us too.</p>
   </div>
 
-  <!-- 1 -->
   <div class="yx-item">
    <span class="yx-num">1</span>
    <h2 class="yx-h2">"What will I be paying in month 3?"</h2>
@@ -177,7 +176,6 @@
    <p class="yx-check"><strong>How to check:</strong> Ask any program for its maintenance-dose price in writing. If they won't give it to you, don't buy.</p>
   </div>
 
-  <!-- 2 -->
   <div class="yx-item">
    <span class="yx-num">2</span>
    <h2 class="yx-h2">"Who actually makes it, and is it compounded?"</h2>
@@ -189,7 +187,6 @@
    <p class="yx-check"><strong>How to check:</strong> Search "yourxhealth.com" on <a href="https://www.legitscript.com/websites/?checker_keywords=yourxhealth.com" target="_blank" rel="noopener">LegitScript's public lookup</a>. Then email YOURx at <a href="mailto:info@yourxhealth.com">info@yourxhealth.com</a> and ask which pharmacy fills your prescription. A real program will tell you.</p>
   </div>
 
-  <!-- 3 -->
   <div class="yx-item">
    <span class="yx-num">3</span>
    <h2 class="yx-h2">"Will a real prescriber review my case? Who?"</h2>
@@ -201,7 +198,6 @@
    <p class="yx-check"><strong>How to check:</strong> Email YOURx at <a href="mailto:info@yourxhealth.com">info@yourxhealth.com</a> before you sign up and ask what the consult covers.</p>
   </div>
 
-  <!-- 4 -->
   <div class="yx-item">
    <span class="yx-num">4</span>
    <h2 class="yx-h2">"What are the side effects, and who shouldn't take it?"</h2>
@@ -213,7 +209,6 @@
    <p class="yx-check"><strong>How to check:</strong> Ask the program to send you its safety information before you pay. You should never have to go hunting for it.</p>
   </div>
 
-  <!-- 5 -->
   <div class="yx-item">
    <span class="yx-num">5</span>
    <h2 class="yx-h2">"Pill or shot? What's the honest difference?"</h2>
@@ -231,7 +226,6 @@
    <p><span class="yx-lbl">When YOURx may not be your best choice:</span> if your insurance covers a brand-name GLP-1 like Zepbound or Wegovy, that could cost you less. Check with your insurer first. We'd rather you start with the right option than start with us.</p>
   </div>
 
-  <!-- mid CTA -->
   <div class="yx-cta">
    <a class="yx-imglink" href="${survey}" data-yx-survey target="_top" rel="noopener" aria-label="Get started: check your eligibility with YOURx Health"><img src="https://files.leadconnectorhq.com/file/6af620e0e2f577d4a30c90f2/tirzepatide-vial-and-syringe-product-shot.png" alt="YOURx Health tirzepatide vial, prescription only" width="1448" height="1086" loading="lazy"></a>
    <p class="yx-cta-title">Weekly injection from $125: see your price at every dose</p>
@@ -239,7 +233,6 @@
    <p class="yx-micro">About 5 minutes. A licensed physician reviews every request.</p>
   </div>
 
-  <!-- 6 -->
   <div class="yx-item">
    <span class="yx-num">6</span>
    <h2 class="yx-h2">"What if I'm not approved, or I want to stop?"</h2>
@@ -251,7 +244,6 @@
    <p><span class="yx-lbl">One more honest thing:</span> many people regain weight after stopping GLP-1 medicine without a plan for what comes next. Ask any program what that plan looks like. Ask YOURx too.</p>
   </div>
 
-  <!-- 7 -->
   <div class="yx-item">
    <span class="yx-num">7</span>
    <h2 class="yx-h2">"Are the reviews real?"</h2>
@@ -263,7 +255,6 @@
    <p class="yx-check"><strong>How to check:</strong> Don't trust a screenshot. Look the company up on Google yourself, and skip the 5-star reviews at first. Go straight to the 2s and 3s. That's where you find out what goes wrong, and whether anyone bothers to fix it.</p>
   </div>
 
-  <!-- summary -->
   <div class="yx-sum">
    <h2 class="yx-h2">The short version</h2>
    <table class="yx-table">
@@ -282,7 +273,6 @@
    <p>If they don't work for you, you now know exactly what to ask everyone else.</p>
   </div>
 
-  <!-- REAL STORIES (videos from YOURx) -->
   <div class="yx-proof">
    <span class="yx-eyebrow">Real Stories</span>
    <h2 class="yx-h2">Hear it from YOURx patients</h2>
@@ -295,7 +285,6 @@
    <p class="yx-vary">Individual results may vary.</p>
   </div>
 
-  <!-- REAL PATIENT FEEDBACK (reviews from YOURx) -->
   <div class="yx-proof">
    <span class="yx-eyebrow">Real Patient Feedback</span>
    <h2 class="yx-h2">In their own words</h2>
@@ -323,7 +312,6 @@
    <p class="yx-vary">Individual results vary. Results depend on your health, dose, diet and activity, and how long you stay on treatment.</p>
   </div>
 
-  <!-- REAL RESULTS (before/after photos from YOURx, unedited) -->
   <div class="yx-proof">
    <span class="yx-eyebrow">Real Results</span>
    <h2 class="yx-h2">Two YOURx patients, before and after</h2>
@@ -347,12 +335,10 @@
    <p class="yx-vary">Individual results vary. Results depend on your health, dose, diet and activity, and how long you stay on treatment.</p>
   </div>
 
-  <!-- offer graphic (clicks to survey) -->
   <div class="yx-offer">
    <a class="yx-imglink" href="${survey}" data-yx-survey target="_top" rel="noopener" aria-label="Get started with YOURx Health: check your eligibility"><img src="https://files.leadconnectorhq.com/file/6afc5ee3893246071fe7b9d3/yourx-health-vial-advertisement.png" alt="YOURx Health prescription tirzepatide: 123,000 prescriptions written, 3,000+ Google reviews at 4.7 stars, consultation, shipping and support included, oral and injectable options, no surprise price increases as your dosage changes" width="1254" height="1254" loading="lazy"></a>
   </div>
 
-  <!-- final CTA -->
   <div class="yx-cta">
    <p class="yx-cta-title">See your price at every dose</p>
    <a class="yx-btn" href="${survey}" data-yx-survey target="_top" rel="noopener">Get Started</a>

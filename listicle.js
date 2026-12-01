@@ -349,7 +349,7 @@
   <div class="yx-logo yx-logo-foot"><a href="${survey}" data-yx-survey target="_top" rel="noopener" aria-label="YOURx Health: get started"><img src="https://assets.cdn.filesafe.space/gEvLxQGmqQxP0v78ubVN/media/6ae8ec18736386d0dcea1109.svg" alt="YOURx Health" width="195" height="26" loading="lazy"></a></div>
   <div class="yx-fine">
    <p>Prescription required; a licensed physician decides eligibility. YOURx tirzepatide is compounded and is not FDA-approved. Compounded medicines are not reviewed by the FDA for safety, effectiveness or quality. Individual results vary. Zepbound, Wegovy and Foundayo are trademarks of their owners; YOURx Health is not affiliated with them.</p>
-   <p>YOURx Health LLC · 880 22nd Street, Beaumont, TX 77706 · (833) 563-1061 · <a href="https://yourxhealth.com/privacy-policy/" target="_blank" rel="noopener">Privacy</a> · <a href="https://yourxhealth.com/terms-of-service/" target="_blank" rel="noopener">Terms</a></p>
+   <p>YOURx Health LLC · 880 22nd Street, Beaumont, TX 77706 · <a href="mailto:info@yourxhealth.com">info@yourxhealth.com</a> · <a href="https://yourxhealth.com/privacy-policy/" target="_blank" rel="noopener">Privacy</a> · <a href="https://yourxhealth.com/terms-of-service/" target="_blank" rel="noopener">Terms</a></p>
   </div>
 
  </div>
